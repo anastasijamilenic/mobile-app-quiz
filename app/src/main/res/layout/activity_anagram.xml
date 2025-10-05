@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="?attr/colorSurface"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/scrambledWordTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/anagram_placeholder"
+        android:textSize="24sp"
+        android:layout_marginBottom="16dp"
+        style="@style/TimerText" />
+
+    <EditText
+        android:id="@+id/answerEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/enter_word"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"
+        android:inputType="text"
+        android:backgroundTint="?attr/colorPrimary" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/submitButton"
+        android:layout_width="200dp"
+    android:layout_height="wrap_content"
+    android:text="@string/submit"
+    style="@style/GameButton"
+    android:layout_marginBottom="12dp"
+    android:layout_gravity="center_horizontal" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/exitButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="@string/exit"
+        style="@style/GameButton"
+        android:layout_marginTop="12dp"
+        android:layout_gravity="center_horizontal" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/restartButton"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="@string/restart"
+        style="@style/GameButton"
+        android:layout_marginTop="12dp"
+        android:layout_gravity="center_horizontal"
+        android:visibility="gone" />
+
+
+
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_marginTop="24dp"
+        style="@style/TimerText" />
+
+
+</LinearLayout>

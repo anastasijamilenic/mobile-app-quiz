@@ -1,0 +1,80 @@
+<resources>
+    <string name="settings">Podešavanja</string>
+
+
+    <string name="result_message">Vaš rezultat je: %1$d poena.</string>
+
+
+    <string name="enter_username">Unesite korisničko ime!</string>
+    <string name="user_added">Korisnik dodat</string>
+    <string name="timer_label">Vrijeme: %1$d s</string>
+    <string name="game_completed">Čestitamo! Završili ste igru.</string>
+    <string name="score_message">Vaš rezultat je: %1$d poena.</string>
+    <string name="app_name">Mozgalica</string>
+    <string name="select_language">Izaberi jezik</string>
+    <string name="apply">Primijeni</string>
+    <string name="welcome">Dobrodošli, %1$s! Odaberite stavku sa menija i počnite igru!</string>
+    <string name="pause">Pauziraj</string>
+    <string name="resume">Nastavi</string>
+    <string name="quit">Prekini</string>
+    <string name="time_default">Vrijeme: 0s</string>
+    <string name="congrats">Čestitamo! Završili ste igru.</string>
+    <string name="pair_found">Par!</string>
+    <string name="anagram_placeholder">Anagram</string>
+    <string name="enter_word">Unesi riječ</string>
+    <string name="submit">Pošalji</string>
+    <string name="exit">Izađi</string>
+    <string name="correct">Tačno!</string>
+    <string name="unknown_user">Nepoznat</string>
+    <string name="game_over">Igra završena. Osvojeni poeni: %1$d</string>
+    <string name="incorrect">Netačno. Tačno je bilo: %1$s</string>
+    <string name="anagram_label">Anagram: %1$s</string>
+    <string name="restart">Restartuj igru</string>
+
+    <string name="winner">Pobjednik: %1$s</string>
+    <string name="draw">Neriješeno!</string>
+    <string name="navigation_drawer_open">Otvori meni</string>
+    <string name="navigation_drawer_close">Zatvori meni</string>
+    <string name="title_tictactoe">Tic Tac Toe</string>
+    <string name="rules_tictactoe">Cilj igre je spojiti tri znaka (X ili O) u jednom redu, koloni ili dijagonali. Igrači se naizmjenično smjenjuju klikom na prazna polja.</string>
+    <string name="scoring_tictactoe">Pobjeda: 100 poena\nNeriješeno: 50 poena\nPoraz: 0 poena</string>
+
+    <string name="title_memory_match">Memory Match</string>
+    <string name="rules_memory_match">Klikni na dvije kartice da otkriješ slike. Ako se poklapaju, ostaju otkrivene. Cilj je pronaći sve parove uz što manje pokušaja.</string>
+    <string name="scoring_memory_match">Rezultat se dobije kada se od 1000 oduzme vrijeme u sekundama koliko Vam je trebalo da završite igru.</string>
+
+    <string name="title_anagram">Anagrami</string>
+    <string name="rules_anagram">Dobijaš nasumično promiješana slova jedne riječi. Cilj je da što brže pogodiš originalnu riječ.</string>
+    <string name="scoring_anagram">Svaka tačna riječ: 1 poen\n</string>
+
+    <string name="scoring_title">Bodovanje:</string>
+    <string name="watch_video">Pogledaj video uputstvo</string>
+
+        <string name="nav_tic_tac_toe">Igraj Tic Tac Toe</string>
+        <string name="nav_anagram">Igraj Anagram</string>
+        <string name="nav_memory_match">Igraj Memory Match</string>
+        <string name="nav_results">Prikaz rezultata</string>
+        <string name="nav_details_tt">Tutorijal Tic Tac Toe</string>
+        <string name="nav_details_an">Tutorijal Anagram</string>
+        <string name="nav_details_mm">Tutorijal Memory Match</string>
+        <string name="nav_settings">Podešavanja</string>
+
+
+        <string name="results_title">Rezultati svih korisnika</string>
+        <string name="filter_username_hint">Unesi korisničko ime</string>
+        <string name="filter_button_text">Filtriraj</string>
+        <string name="filter_score_hint">Minimalni broj poena</string>
+        <string name="filter_score_button_text">Filtriraj poene</string>
+        <string name="filter_game_hint">Unesi naziv igre</string>
+        <string name="filter_game_button_text">Filtriraj igru</string>
+    <string name="results_list_description">Lista rezultata korisnika</string>
+
+
+
+
+
+
+    <string name="game_tictactoe">Tic-Tac-Toe</string>
+
+
+</resources>

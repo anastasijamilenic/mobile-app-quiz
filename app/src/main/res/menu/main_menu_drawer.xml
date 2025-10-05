@@ -1,0 +1,12 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_tic_tac_toe" android:title="@string/nav_tic_tac_toe" android:icon="@drawable/baseline_arrow_circle_right_24" />
+        <item android:id="@+id/nav_anagram" android:title="@string/nav_anagram" android:icon="@drawable/baseline_arrow_circle_right_24"/>
+        <item android:id="@+id/nav_memory_match" android:title="@string/nav_memory_match" android:icon="@drawable/baseline_arrow_circle_right_24" />
+        <item android:id="@+id/nav_results" android:title="@string/nav_results" android:icon="@drawable/baseline_arrow_circle_right_24" />
+        <item android:id="@+id/nav_details_tt" android:title="@string/nav_details_tt" android:icon="@drawable/baseline_arrow_circle_right_24" />
+        <item android:id="@+id/nav_details_an" android:title="@string/nav_details_an" android:icon="@drawable/baseline_arrow_circle_right_24" />
+        <item android:id="@+id/nav_details_mm" android:title="@string/nav_details_mm" android:icon="@drawable/baseline_arrow_circle_right_24" />
+        <item android:id="@+id/nav_settings" android:title="@string/nav_settings" android:icon="@drawable/baseline_arrow_circle_right_24" />
+    </group>
+</menu>
